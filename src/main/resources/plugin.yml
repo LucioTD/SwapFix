@@ -1,0 +1,7 @@
+name: SwapFix
+version: ${version}
+main: io.github.luciotd.swapfix.SwapFix
+api-version: '1.21'
+folia-supported: true
+author: LucioTD
+description: Restores vanilla attribute swapping on Paper with zero per-tick cost.
